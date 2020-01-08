@@ -1,1 +1,2 @@
-SkillsAPI.jar
+Coming soon...
+Class: SkillsAPI
