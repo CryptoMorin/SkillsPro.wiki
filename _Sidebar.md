@@ -1,10 +1,19 @@
-**[Home](https://github.com/CryptoMorin/Skills/wiki)**
+* [Home](https://github.com/CryptoMorin/SkillsPro/wiki)
+* [Features](https://github.com/CryptoMorin/SkillsPro/wiki/Features)
+* [Installation](https://github.com/CryptoMorin/SkillsPro/wiki/Installation)
+  * [Setup](https://github.com/CryptoMorin/SkillsPro/wiki/Installation#setup)
+  * [Compatibility](https://github.com/CryptoMorin/SkillsPro/wiki/Installation#compatibility)
 
-**Features**
-* [Leveling](https://github.com/CryptoMorin/Skills/wiki/Leveling)
-* [Energy Types](https://github.com/CryptoMorin/Skills/wiki/Energy-Types)
-* [Stat Points](https://github.com/CryptoMorin/Skills/wiki/Stat-Points)
-* [Mastery](https://github.com/CryptoMorin/Skills/wiki/Mastery)
+# Basics
+* [Commands](https://github.com/CryptoMorin/SkillsPro/wiki/Commands)
+* [Permissions](https://github.com/CryptoMorin/SkillsPro/wiki/Permissions)
+* [Placeholders](https://github.com/CryptoMorin/SkillsPro/wiki/Placeholders)
+* [Config](https://github.com/CryptoMorin/SkillsPro/wiki/Config)
+  * [Main](https://github.com/CryptoMorin/SkillsPro/wiki/Config#main)
+  * [Language File](https://github.com/CryptoMorin/SkillsPro/wiki/Config#language-file)
+  * [GUIs](https://github.com/CryptoMorin/SkillsPro/wiki/Config#guis)
 
-**Developers**
-* [API](https://github.com/CryptoMorin/Skills/wiki/API)
+# Others
+* [Troubleshooting](https://github.com/CryptoMorin/SkillsPro/wiki/Troubleshooting)
+* [FAQ](https://github.com/CryptoMorin/SkillsPro/wiki/FAQ)
+* [API](https://github.com/CryptoMorin/SkillsPro/wiki/API)
