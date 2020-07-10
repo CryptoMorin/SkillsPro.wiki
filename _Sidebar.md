@@ -13,6 +13,16 @@
   * [Language File](https://github.com/CryptoMorin/SkillsPro/wiki/Config#language-file)
   * [GUIs](https://github.com/CryptoMorin/SkillsPro/wiki/Config#guis)
 
+# Mechanics
+* [Skills](https://github.com/CryptoMorin/SkillsPro/wiki/Skills)
+  * [Classes](https://github.com/CryptoMorin/SkillsPro/wiki/Skills#classes)
+  * [Abilities](https://github.com/CryptoMorin/SkillsPro/wiki/Skills#abilities)
+    * [Passive](https://github.com/CryptoMorin/SkillsPro/wiki/Skills#passive)
+    * [Active](https://github.com/CryptoMorin/SkillsPro/wiki/Skills#active)
+  * [Stat Points](https://github.com/CryptoMorin/SkillsPro/wiki/Skills#stat-points)
+* [Masteries](https://github.com/CryptoMorin/SkillsPro/wiki/Masteries)
+* [Party & Friends](https://github.com/CryptoMorin/SkillsPro/wiki/Party_and_Friends)
+
 # Others
 * [Troubleshooting](https://github.com/CryptoMorin/SkillsPro/wiki/Troubleshooting)
 * [FAQ](https://github.com/CryptoMorin/SkillsPro/wiki/FAQ)
