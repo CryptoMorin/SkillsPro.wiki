@@ -133,10 +133,10 @@ public class SwordsmanJigsaw extends ActiveAbility {
 
 Do not use scaling methods inside the abilities constructor for scheduled timers or anything else. Override this method instead:
 ```java
-    @Override
-    public void start() {
-        addTask(new BukkitRunnable() -> ...)
-    }
+@Override
+public void start() {
+    addTask(new BukkitRunnable() -> ...)
+}
 ```
 This will start the schedulers after the skill is registered. Note that You need to use `addTask` to prevent memory leaks on reloads.
 
