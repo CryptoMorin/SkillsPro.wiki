@@ -51,7 +51,7 @@ Name | Description
 `SkillXPGainEvent` | Called when a player gets skills XP after killing.
 `SkillSoulGainEvent` | Called when a player gets skills souls after killing.
 `SkillLevelUpEvent` | Called when a player levels up after getting enough XP. `SkilledPlayer#levelUp`
-`SkillToggleAbilityEvent` Called when a player disables or enables an ability from `/skills improve` GUI.
+`SkillToggleAbilityEvent` | Called when a player disables or enables an ability from `/skills improve` GUI.
 `SkillEnergyChangeEvent` | Called when a player's energy changes.
 `SkilLActiveStateChangeEvent` | Called when a player is ready to use an active skill.
 `CustomHudChangeEvent` | Called when the ActionBar or Bossbar is updated.
