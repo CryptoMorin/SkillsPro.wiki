@@ -37,7 +37,7 @@ Now you can use `hover:{}` anywhere in the message. The default format for hover
 
 # Main
 Plugin configuration files are split into separate files to organize options. The main config is `config.yml` for sure.\
-All the config files are automatically reloaded, please read [here](https://github.com/CryptoMorin/KingdomsX/wiki/Installation#reloading).\
+All the config files are automatically reloaded, please read [here](https://github.com/CryptoMorin/SkillsPro/wiki/Installation#reloading).\
 Config files are not translatable but the language file and all the GUIs are.\
 Config files don't automatically add new options for outdated configs, they use the default option if an option is missing.
 
@@ -45,7 +45,7 @@ Config files don't automatically add new options for outdated configs, they use 
 The default language file is `en.yml` which is not saved in the plugin, it's generated automatically.\
 Language files automatically add new entries to their list, however they don't remove any old ones. If a translated language file is missing an entry, it'll copy one from the original (English) version into the file instead. Language entries don't have any explanation, they're mostly easy to understand. If you couldn't find the usage for an entry, you can always ask.
 
-The language entry format for all the commands are `commands -> [groups...] -> <name>` where `[groups...]` are the main command names of that command and `<name>` is the main command name of that command. The group and names are explained in the [permissions](https://github.com/CryptoMorin/KingdomsX/wiki/Permissions) section.
+The language entry format for all the commands are `commands -> [groups...] -> <name>` where `[groups...]` are the main command names of that command and `<name>` is the main command name of that command. The group and names are explained in the [permissions](https://github.com/CryptoMorin/SkillsPro/wiki/Permissions) section.
 
 All the language entries support:
 * Chat Colors
@@ -137,16 +137,16 @@ You can change the entire item property by using `condition` option and putting 
 options:
   hello:
     activated:
-      condition: "%kingdoms_members% > 10"
+      condition: "%skills_party_members% > 10"
       name: "&2Activated"
       material: GREEN_WOOL
     else:
       # We use true here because if the previous condition wasn't met,
-      # there is no need for us to use "%kingdoms_members% <= 10" here.
+      # there is no need for us to use "%skills_party_members% <= 10" here.
       condition: true
       name: "&4Disabled"
       material: RED_WOOL
       sound:
-        "%kingdoms_members% <= 5": BLOCK_ANVIL_FALL
+        "%skills_party_members% <= 5": BLOCK_ANVIL_FALL
         "true": BLOCK_ANVIL_BREAK
 ```
