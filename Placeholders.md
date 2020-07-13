@@ -27,5 +27,5 @@ If you don't have a kingdom, all the text (string) placeholder will output an em
 
 Placeholder | Description
 --- | ---
-`%kingdoms_chat_channel%` | Your current chat channel name.
-`%kingdoms_joined%` | The time that you joined your kingdom.
+`%skills_skill%` | Your skill internal name. The name used for files in Skills folder.
+`%skills_skill_displayname%` | Your skill name that is in each skill config defined with `name`
