@@ -57,3 +57,76 @@ Name | Description
 `CustomHudChangeEvent` | Called when the ActionBar or Bossbar is updated.
 `EidolonImbalanceChangeEvent` | Called when an Eidolon's energy is full and it's switching between light and dark form.
 
+
+# Custom Skills & Abilities
+Players can already make custom skills with different abilities by just adding a new file in the `Skills` folder. There's no in-game feature to make custom abilities as most of the SkillsPro abilities are unique and cannot be made by normal editors.
+
+You can still make a new skill from the code. The order of this is important.
+```java
+Skill skill = new Skill(name);
+YamlAdapter adapter = new YamlAdapter(new File(plugin.getDataFolder(), path), resourcePath).register();
+skill.setAdapter(adapter);
+
+SkillManager.registerScalings(skill);
+SkillManager.register(skill);
+```
+
+### Abilities
+Before registering your skill, you have to register your abilities. There are two types of abilities:
+
+#### Passive Abilities
+These abilities activate themselves with events. Ability class has a method called `checkup` You usually have to do this as the first thing in your event before doing anything else. This method will do several basic checks and return null if the player can't use this ability for whatever reason.
+
+```java
+public class SwordsmanJigsaw extends Ability {
+    public SwordsmanJigsaw() {
+        super("Swordsman", "jigsaw");
+    }
+
+    @EventHandler
+    public void onHit(EntityDamageByEntityEvent event) {
+        Player player = event.getPlayer();
+        SkilledPlayer info = checkup(player);
+        if (info == null) return;
+    }
+}
+```
+
+#### Active Abilities
+These abilities only activate manually by the player. Instead of `checkup`, you have to use `activeCheckup` for these abilities.\
+There are two types of active abilities. Instant and non-instant. The 3rd argument in the ActiveAbility constructor determines whether this is an instant ability or not.
+
+##### Non-Instant Active Abilities
+They only activate after the player activated the ability using activation keys, and they hit an entity as the ability's target. The main event used for these abilities are `EntityDamageByEntityEvent`
+
+```java
+public class SwordsmanJigsaw extends ActiveAbility {
+    public SwordsmanJigsaw() {
+        super("Swordsman", "jigsaw", false);
+    }
+
+    @EventHandler
+    public void onHit(EntityDamageByEntityEvent event) {
+        Player player = event.getPlayer();
+        SkilledPlayer info = activeCheckup(player);
+        if (info == null) return;
+    }
+}
+```
+
+##### Instant Active Abilities
+They activate immediately after the player used the activation keys. These abilities do not have a specific target. They'll be activated from a method called `useSkill` that you have to override.
+
+```java
+public class SwordsmanJigsaw extends ActiveAbility {
+    public SwordsmanJigsaw() {
+        super("Swordsman", "jigsaw", true);
+    }
+
+    @Override
+    public void useSkill(Player player) {
+        SkilledPlayer info = activeCheckup(player);
+        if (info == null) return;
+    }
+}
+```
