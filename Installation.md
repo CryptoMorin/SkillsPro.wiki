@@ -25,9 +25,7 @@ Updating plugin versions should be fine as well. If anything breaks, you can sti
 New language options will be added automatically to your language file, for other configs, if the option is missing it'll use the default option in the plugin. However that's not the same for GUIs as they're 100% customizable.
 
 ### Uninstallation
-Kingdoms plugin can be removed from your server safely, however the turret and structure blocks and holograms will stay in the world.\
-So if you're planning to remove Kingdoms, be prepared to reset your world and player inventories.
-
+SkillsPro plugin can be removed from your server safely. If you have armor weights enabled, that's a little bit of a problem.
 If you just want to do a simple reset for players to start over again, other than resetting world and inventories, you just need to remove the **players** folder in the plugin folder.
 
 <br>
