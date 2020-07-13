@@ -25,5 +25,4 @@
 
 # Others
 * [Troubleshooting](https://github.com/CryptoMorin/SkillsPro/wiki/Troubleshooting)
-* [FAQ](https://github.com/CryptoMorin/SkillsPro/wiki/FAQ)
 * [API](https://github.com/CryptoMorin/SkillsPro/wiki/API)
