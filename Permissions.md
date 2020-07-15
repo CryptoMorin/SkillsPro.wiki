@@ -24,4 +24,3 @@ For example, to take **skills.command.select** permission using LuckPerms, you n
 # Other Permissions
 Permission | Description
 --- | ---
-`skills.test` | View another s's info.
