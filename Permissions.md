@@ -17,7 +17,7 @@ If your permission plugin supports wildcards `*` you can use that as well. For e
 An ideal permission plugin suitable for any server is [LuckPerms](https://www.spigotmc.org/resources/28140/).
 
 To take away the default permissions given to players, you have to give them a negative permission. Different permission plugins have different ways of doing this. It's always recommended to use the plugin's commands to do these.\
-For example, to take **skills.command.select** permission using LuckPerms, you need to do **/lp group <group> permission unset skills.command.select**
+For example, to take **skills.command.select** permission using LuckPerms, you need to do **/lp group \<group> permission unset skills.command.select**
 
 <br>
 
