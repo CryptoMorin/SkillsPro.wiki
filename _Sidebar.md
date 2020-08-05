@@ -14,14 +14,16 @@
   * [GUIs](https://github.com/CryptoMorin/SkillsPro/wiki/Config#guis)
 
 # Mechanics
-* [Skills](https://github.com/CryptoMorin/SkillsPro/wiki/Skills)
-  * [Classes](https://github.com/CryptoMorin/SkillsPro/wiki/Skills#classes)
-  * [Abilities](https://github.com/CryptoMorin/SkillsPro/wiki/Skills#abilities)
+* [XP](https://github.com/CryptoMorin/SkillsPro/wiki/xp)
+* [Souls](https://github.com/CryptoMorin/SkillsPro/wiki/souls)
+* [Stats](https://github.com/CryptoMorin/SkillsPro/wiki/Skills#stas)
+* [Abilities](https://github.com/CryptoMorin/SkillsPro/wiki/Skills#abilities)
     * [Passive](https://github.com/CryptoMorin/SkillsPro/wiki/Skills#passive)
     * [Active](https://github.com/CryptoMorin/SkillsPro/wiki/Skills#active)
-  * [Stat Points](https://github.com/CryptoMorin/SkillsPro/wiki/Skills#stat-points)
-* [Masteries](https://github.com/CryptoMorin/SkillsPro/wiki/Masteries)
-* [Party & Friends](https://github.com/CryptoMorin/SkillsPro/wiki/Party_and_Friends)
+      * [Instant](https://github.com/CryptoMorin/SkillsPro/wiki/Skills#instant)
+      * [Non-instant](https://github.com/CryptoMorin/SkillsPro/wiki/Skills#non-instant)
+* [Masteries](https://github.com/CryptoMorin/SkillsPro/wiki/masteries)
+* [Party & Friends](https://github.com/CryptoMorin/SkillsPro/wiki/Skills#party--friends)
 
 # Others
 * [Troubleshooting](https://github.com/CryptoMorin/SkillsPro/wiki/Troubleshooting)
