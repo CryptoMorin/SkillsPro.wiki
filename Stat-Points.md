@@ -1,1 +1,0 @@
-You gain stat points normally by levelling up in Skills. Stat points can also be issued via commands. Players gain stat points when levelling up even when no skill is chosen.
