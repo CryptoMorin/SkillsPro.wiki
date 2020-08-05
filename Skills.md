@@ -56,3 +56,4 @@ You can upgrade your masteries from (/skills mastery)[link] command.
 
 ## Party & Friends
 Skills has a small built-in party system. This system provides basic features such as PvP protections, friend teleportation and party chat. It's also used for some instant active abilities such as **Priest's Asclepius** to distinguish friends from enemies. This is useful when you don't have a Factions/Towny/Kingdoms plugin or just want to blacklist certain players from getting harmed by your abilities. It's also useful to stop adding support for every single party or friends plugin out there.
+Being in a party also has the advantage of distributing your gained XP and souls to your party members.
