@@ -4,8 +4,8 @@ The API will definitely change if needed without hesitation, so some plugins mig
 Currently, SkillsPro doesn't have a Maven repository. The best thing to do is to just import the JAR directly.\
 Don't forget to add `SkillsPro` to your `plugin.yml` -> `softdepend`
 
-All the objects have optimized `equals` and `hashCode` methods that can be used. You can figure out most of the things you're looking for just be following your IDE's auto completion. Take a look at some examples at the end of the page.\
-90% of the API is thread-safe unless the method is dealing with bukkit related operations.
+All the objects have optimized `equals` and `hashCode` methods that can be used. You can figure out most of the things you're looking for just by following your IDE's auto completions. Take a look at some examples at the end of the page.\
+90% of the API is thread-safe unless the method is dealing with Bukkit related operations.
 
 # Basics
 
