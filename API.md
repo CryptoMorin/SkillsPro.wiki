@@ -1,7 +1,7 @@
-SkillsPro API quite stable and easy to learn. Anyone with basic Java knowledge can use the API.\
+SkillsPro API is quite stable and easy to learn. Anyone with basic Java knowledge can use the API.\
 The API will definitely change if needed without hesitation, so some plugins might break after API updates.
 
-Currently, SkillsPro has no Maven repository. The best thing to do is to just import the JAR directly.\
+Currently, SkillsPro doesn't have a Maven repository. The best thing to do is to just import the JAR directly.\
 Don't forget to add `SkillsPro` to your `plugin.yml` -> `softdepend`
 
 All the objects have optimized `equals` and `hashCode` methods that can be used. You can figure out most of the things you're looking for just be following your IDE's auto completion. Take a look at some examples at the end of the page.\
