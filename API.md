@@ -131,16 +131,31 @@ public class SwordsmanJigsaw extends ActiveAbility {
 }
 ```
 
-Do not use scaling methods inside the abilities constructor for scheduled timers or anything else. Override this method instead:
+Do not use scaling methods inside the ability's constructor for scheduled timers or anything else. Override this method instead:
 ```java
 @Override
 public void start() {
-    addTask(new BukkitRunnable() -> ...)
+    addTask(new BukkitRunnable());
 }
 ```
 This will start the schedulers after the skill is registered. Note that You need to use `addTask` to prevent memory leaks on reloads.
 
-If you want to translate a placeholder in the ability's description in `/skill improve` you can also override a method called `applyEdits`
+To set the title and the description of the ability, simply override these two methods.
+```java
+@Override
+public String getName() {
+    return name;
+}
+
+@Override
+public String getDescription(SkilledPlayer info) {
+    // A simple way to translate placeholders is to use ServiceHandler.translatePlaceholders()
+    return description;
+}
+```
+
+If you want to translate a placeholder in the ability's description in `/skill improve` you can also override a method called `applyEdits`\
+This method returns an array objects with a pair-like structure. `variable, replacement, variable2, replacement2, variable3, replacemenet3, ..., ...`
 ```java
 @Override
 public Object[] applyEdits(SkilledPlayer info) {
