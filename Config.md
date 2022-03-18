@@ -1,1 +1,1 @@
-This page follows the same rules as this [page](https://github.com/CryptoMorin/KingdomsX/wiki/GUIs) however note that some shown features in that page might not be supported.
+This page follows the same rules as this [page](https://github.com/CryptoMorin/KingdomsX/wiki/Config) and [this GUI page](https://github.com/CryptoMorin/KingdomsX/wiki/GUIs) however note that some shown features in that page might not be supported.
