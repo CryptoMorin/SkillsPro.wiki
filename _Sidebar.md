@@ -9,9 +9,6 @@
 * [Permissions](https://github.com/CryptoMorin/SkillsPro/wiki/Permissions)
 * [Placeholders](https://github.com/CryptoMorin/SkillsPro/wiki/Placeholders)
 * [Config](https://github.com/CryptoMorin/SkillsPro/wiki/Config)
-  * [Main](https://github.com/CryptoMorin/SkillsPro/wiki/Config#main)
-  * [Language File](https://github.com/CryptoMorin/SkillsPro/wiki/Config#language-file)
-  * [GUIs](https://github.com/CryptoMorin/SkillsPro/wiki/Config#guis)
 
 # Mechanics
 * [XP](https://github.com/CryptoMorin/SkillsPro/wiki/xp)
