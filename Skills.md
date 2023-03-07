@@ -1,6 +1,6 @@
 Each player can have a **skill (class)** and each skill can have multiple **abilities (improvement)**. There are 2 types of abilities **passive** and **active** and there are 2 types of active abilities; **instant** and **non-instant**.
 
-Players can choose a skill from the (/skill select)[LINK] GUI. To start using an ability, you need to unlock and upgrade it. You'll have level up in order to unlock some abilities. To upgrade an ability, go to (/skills improve)[LINK] GUI.\
+Players can choose a skill from the [/skill select](LINK) GUI. To start using an ability, you need to unlock and upgrade it. You'll have level up in order to unlock some abilities. To upgrade an ability, go to [/skills improve](LINK) GUI.\
 By default, your XP, stats and level are separated for different skills.
 
 ## XP
@@ -8,14 +8,14 @@ Skills XP is completely separated from Vanilla XP and can be gained by killing m
 
 ## Souls
 Souls are skills currency. You can get souls from killing mobs. By default, killing anything will give you one soul. You can configure how much souls each mob will give based on different conditions in `config.yml` -> `souls` section. You'll also lose a few souls when you die.\
-Souls are mainly used for upgrades such as (/skills improve)[LINK] and (/skills mastery)[LINK]
+Souls are mainly used for upgrades such as [/skills improve](LINK) and [/skills mastery](LINK)
 
 ## Stats
-Stats are basically variables used in ability equations to make them stronger. You can upgrade your stats in [/skills stats](LINK) GUI. If an ability's equation depends on a specific stat, the number for that equation is colored based on the stat color (which can be found in `config.yml` -> `stats` section) in the (/skills improve)[LINK] GUI. If an ability depends on multiple stat types, the color is the first stat that can be found in the equation.
+Stats are basically variables used in ability equations to make them stronger. You can upgrade your stats in [/skills stats](LINK) GUI. If an ability's equation depends on a specific stat, the number for that equation is colored based on the stat color (which can be found in `config.yml` -> `stats` section) in the [/skills improve](LINK) GUI. If an ability depends on multiple stat types, the color is the first stat that can be found in the equation.
 
 ## Abilities
 Each skill (class) can have multiple abilities. There are 2 types of abilities **passive** and **active**\
-Players need to unlock and upgrade the ability from (/skills improve)[LINK] GUI in order to use them. You can also disable specific abilities in the GUI.
+Players need to unlock and upgrade the ability from [/skills improve](LINK) GUI in order to use them. You can also disable specific abilities in the GUI.
 
 If an ability is not working make sure:
 * The ability is unlocked and upgraded.
@@ -52,7 +52,7 @@ If you do not hit a target within the next few seconds, it'll go out of ready st
 
 ## Masteries
 Masteries are a small replacement for McMMO and Jobs. While they have a similar behaviour, it doesn't completely replace them with all their features. They're basically passive abilities that are available for all the players, even those without a skill.
-You can upgrade your masteries from (/skills mastery)[link] command.
+You can upgrade your masteries from [/skills mastery](LINK) command.
 
 ## Party & Friends
 Skills has a small built-in party system. This system provides basic features such as PvP protections, friend teleportation and party chat. It's also used for some instant active abilities such as **Priest's Asclepius** to distinguish friends from enemies. This is useful when you don't have a Factions/Towny/Kingdoms plugin or just want to blacklist certain players from getting harmed by your abilities. It's also useful to stop adding support for every single party or friends plugin out there.
